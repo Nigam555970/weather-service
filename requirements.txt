@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+pandas
+matplotlib
+weasyprint
+# Install these for WeasyPrint's dependencies on Linux/Mac:
+# libffi-dev, libxml2-dev, libxslt1-dev, pango-dev, libcairo2-dev, libgdk-pixbuf2.0-dev

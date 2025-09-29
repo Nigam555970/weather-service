@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    volumes:
+      # Mount the current directory (for code changes and DB persistence)
+      - .:/app
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional environment setup
+      PYTHONPATH: /app
