@@ -6,10 +6,9 @@ import base64
 from datetime import datetime, timedelta
 from typing import Dict,Tuple, Any, List
 
-OPEN_METEO_URL = "https://api.open-meteo.com/v1/meteoswiss"
+OPEN_METEO_URL = "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&hourly=temperature_2m"
 
 def fetch_open_meteo_data(lat: float, lon: float) -> Dict[str, Any]:
-    """Fetches past 48 hours of weather data from Open-Meteo."""
     end_date = datetime.now()
     start_date = end_date - timedelta(days=2)
     

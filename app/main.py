@@ -26,5 +26,5 @@ app.include_router(api_router, prefix="/api")
 def read_root():
     return {
         "message": "Welcome to the Weather Reporting Service. "
-                   "Use /api/weather-report or /api/export."
+                   "Use /api/weather-report or /api/export/excel"
     }
